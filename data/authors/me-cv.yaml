@@ -12,6 +12,7 @@ experience:
   - role: 'Software Engineer Intern'
     org: 'Upscale AI'
     start: 2026-06-15
+    end: 2026-09-12
     summary: |
       I researched and evaluated different 
       forms of GPU-accelerated Static Timing Analysis (STA) 
@@ -21,6 +22,7 @@ experience:
   - role: 'Teaching Assistant'
     org: 'Art of Problem Solving'
     start: 2025-06-15
+    end: 2026-02-01
     summary: 'I primarily assisted with middle school contest math classes'
   
 

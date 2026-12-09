@@ -14,14 +14,7 @@ links:
     label: Code
 ---
 
-A small project I started to learn concurrency and how servers actually talk to clients. It
-speaks the Redis wire protocol, so you can point a normal `redis-cli` at it.
+A small project for me to learn concurrency/server communication. It speaks the Redis protocol (RESP), so you can point `redis-cli -p 6380` at it. It is written in Java 21, and GitHub Actions runs the Maven/JUnit test suite on push.
 
-The parser reads off a byte buffer by hand rather than going through a library, since that was
-the part I wanted to understand. Commands go through a dispatcher into a keyspace that is
-split across striped locks, so two clients touching unrelated keys do not wait on each other.
-Blocking commands like `BLPOP` park the client in a waiter queue instead of polling, which is
-the piece I got wrong the most times before it worked.
-
-There are tests on the parts that are easy to get subtly wrong: the parser, the locking, and
-the blocking path.
+How it works:
+Each connection gets a virtual thread. A parser reads off a manually built byte buffer, and commands go through a dispatcher into a keyspace mapped with `ConcurrentHashMap`. List commands take one of 64 striped locks, so commands on different keys only contend when their keys hash to the same stripe.

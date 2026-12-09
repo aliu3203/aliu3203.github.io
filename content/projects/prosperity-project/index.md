@@ -5,7 +5,7 @@ summary: Trading algorithm with data visualization tools + backtester used durin
 tech_stack:
  - Python
  - Jupyter Notebooks
-status: 'WIP'
+status: 'Complete'
 
 links:
   - type: github
@@ -13,10 +13,10 @@ links:
     label: Code
 ---
 
-IMC Propserity is an algo trading competition judged by a Python file with logic.
+IMC Prosperity is an algorithmic trading competition: each round you submit a Python trading algorithm, and it is scored on the profit it makes in a simulated market.
 
-The repo contains all of our work throughout the competition. Most algorithms written were market making. There are some Jupyter notebooks we used to look for any patterns. 
+The repo contains all of our work throughout the competition. Most of the algorithms were market making, with EMA/z-score mean reversion on products that looked mean-reverting. The Jupyter notebooks are where we looked for patterns, including fitting implied-volatility smiles for the options round.
 
-We ran strategies via JMerle's backtester from the previous competition. 
+We backtested strategies with jmerle's backtester from the previous competition.
 
-There also contains plotting tools that helped us visualize and spot patterns from early rounds. For example, we noted that on one-sided buy/sell orders, we could completely low-ball a seller/scam a buyer from our visualizer.
+There is also a plotting tool that helped us spot patterns from early rounds. For example, we noted that on one-sided buy/sell orders, we could completely low-ball a seller/scam a buyer from our visualizer.

@@ -4,21 +4,10 @@ date: 2026-09-03
 summary: 'Scripts to pull from oscilloscope and analysis'
 links:
   - type: github
-    url: https://github.com/aliu3203/pulsedWire
+    url: https://github.com/aliu3203/picoscopeApp
     label: Github Repo
 ---
 
-To map the field of a permanent magnet quadrupole, we string a thin copper wire through it
-and send a current pulse down the wire. The field kicks it, a displacement travels along the
-wire, and a photodiode watches the wire move across a laser. The signal that comes back tells
-you about the field the wire passed through.
+I run pulsed-wire measurements for PMQs. In particular, I am interested in the precise roll alignment of these PMQs.
 
-Most of the difficulty is not in the measurement. It is in the setup. The wire has to sit on
-the magnetic axis to within microns, and if it does not, a good part of what you measure is
-your own misalignment rather than the magnet. So most of my time goes into alignment
-procedures and into checking that things like tension, sag and pulse shape repeat from run to
-run.
-
-The code in the repo is the data collection half. It talks to the oscilloscope over serial and
-pulls waveforms back as binary blocks instead of parsing the ASCII output, which is both
-faster and less fragile, then saves the traces for later.
+The repo contains python modules `scan_align` + `roll_align` that directly connect to picoscope and open a small window with automated collection, plotting, and fitting capabilities.

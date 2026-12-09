@@ -14,6 +14,6 @@ sections:
       section: 'research/musumeci-group'
 ---
 
-I run pulsed wire measurement on permanent magnetic quadrupoles (PMQs). I work on developing ways to align a copper wire to micron precision. 
+I run pulsed wire measurement on permanent magnetic quadrupoles (PMQs). I work on developing ways to precisely align the roll of PMQs.
 
 I've also worked on a classification project to distinguish between new acceleration techniques and standard acceleration papers on PRAB and high impact journals.
