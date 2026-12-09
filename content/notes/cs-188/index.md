@@ -6,7 +6,7 @@ course_title: 'CS 188 - Introduction to Machine Learning'
 # shown on the card, so set that to the quarter.
 
 term: 'Fall 2026'
-summary: ''
+summary: 'Notes for Machine Learning taught by Prof. Sankararaman.'
 pages: 52
 tags:
   - Computer Science
